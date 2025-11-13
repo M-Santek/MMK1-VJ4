@@ -1,0 +1,65 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #c7b6cc;
+  margin: 50px;
+}
+
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse; 
+  border: 2px solid #333;
+  border-radius: 10px;
+  overflow: hidden; 
+}
+
+thead th {
+  background-color: #64446e;
+  color: white;
+  padding: 10px;
+  border: 1px solid #333;
+  height: 40px;
+}
+
+tbody td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: center;
+  height: 35px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e8f0fe;
+}
+
+tbody tr:hover {
+  background-color: #a99ae6;
+}
+
+td.prisutan {
+  background-color: #c8f7c5;
+  font-weight: bold;
+}
+
+td.neprisutna,
+td.neprisutan {
+  background-color: #c270a1;
+  font-weight: bold;
+}
+
+#posebna {
+  background-color: gold;
+}
+
+tbody td:first-child,
+thead th:first-child {
+  width: 60px;
+}
+
+tbody td:last-child,
+thead th:last-child {
+  width: 120px;
+}
